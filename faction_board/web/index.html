@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="et">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fraktsioonide tahvel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="app" class="hidden">
+      <header class="header">
+        <div>
+          <p class="eyebrow">Fraktsioonide info</p>
+          <h1>Fraktsioonide tahvel</h1>
+          <p class="hint">Ava käsuga /fraktsioonid või kiirklahviga F6</p>
+        </div>
+        <div class="header-actions">
+          <button class="ghost" id="refresh">Värskenda</button>
+          <button class="primary" id="close">Sulge</button>
+        </div>
+      </header>
+
+      <section class="stats" id="stats"></section>
+
+      <section class="faction-grid" id="faction-grid"></section>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
